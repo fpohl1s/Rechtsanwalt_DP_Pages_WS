@@ -1,0 +1,213 @@
+body {  
+    font-family: Arial, sans-serif;  
+    max-width: 900px;  
+    margin: 40px auto;  
+    padding: 0 20px;  
+    line-height: 1.6;  
+    color: #222;  
+  }  
+    
+  header {  
+    margin-bottom: 30px;  
+  }  
+    
+  nav a {  
+    margin-right: 15px;  
+    text-decoration: none;  
+    color: #003366;  
+    font-weight: bold;  
+  }  
+    
+  nav a:hover {  
+    text-decoration: underline;  
+  }  
+    
+  h1, h2 {  
+    color: #003366;  
+  }  
+    
+  footer {  
+    margin-top: 60px;  
+    font-size: 0.9em;  
+    color: #666;  
+  }  
+  .site-footer {  
+    display: flex;  
+    align-items: center;  
+    justify-content: center;  
+    gap: 20px;  
+    padding: 20px;  
+    background-color: #f5f5f5;  
+    font-size: 0.9rem;  
+}  
+  
+.footer-logo img {  
+    height: 50px;      /* Logo-Größe anpassen */  
+    width: auto;  
+}  
+  
+.footer-links a {  
+    margin: 0 5px;  
+    text-decoration: none;  
+} 
+    
+  ul {  
+    padding-left: 20px;  
+  }  
+    
+  .notice {  
+    background: #f5f5f5;  
+    padding: 15px;  
+    border-left: 4px solid #003366;  
+    margin: 20px 0;  
+  }  
+
+  .hero-image {  
+    width: 100%;  
+    max-width: 400px;  
+    margin: 20px 0;  
+    border-radius: 4px;  
+}  
+  
+/* Hero-Header */  
+.hero {  
+    position: relative;  
+    color: #fff;  
+    padding: 40px 20px 30px; /* kürzer als vorher */  
+    overflow: hidden;  
+}  
+  
+/* Hintergrundbild mit starkem Fade nach links */  
+.hero::before {  
+  content: "";  
+  position: absolute;  
+  inset: 0;  
+
+  background-image:  
+      linear-gradient(  
+          to left,  
+          rgba(255, 255, 255, 0.0) 0%,  
+          rgba(255, 255, 255, 0.25) 40%,  
+          rgba(255, 255, 255, 0.65) 60%,  
+          rgba(255, 255, 255, 1.0) 75%  
+      ),  
+      url("images/kanzlei.jpg");  
+
+  background-size: cover;  
+  background-position: center right;  
+  z-index: 0;  
+}   
+  
+/* Inhalt über dem Bild */  
+.hero-content {  
+    position: relative;  
+    z-index: 1;  
+    max-width: 900px;  
+    margin: 0 auto;  
+}  
+  
+/* Logo näher an die Überschrift */  
+.hero-logo {  
+    max-width: 200px;  
+    height: auto;  
+    margin-bottom: 5px; /* enger Abstand */  
+}  
+  
+/* Navigation */  
+.hero nav a {  
+  color: #444;  
+  text-decoration: none;  
+  margin-right: 20px;  
+}  
+
+.hero nav a.active {  
+  font-weight: 600;  
+  border-bottom: 2px solid #0b3c5d;  
+}  
+
+.hero nav a:hover {  
+  color: #0b3c5d;  
+}    
+  
+/* Überschrift */  
+.hero h1 {  
+    margin-top: 0;  
+    margin-bottom: 6px; /* näher am Logo */  
+    color: #ffffff;  
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);  
+}  
+  
+/* Untertitel */  
+.hero p {  
+  margin-top: 0;  
+  color: #4a4a4a;  
+}    
+  
+/* Responsive Anpassung */  
+@media (max-width: 600px) {  
+    .hero {  
+        padding: 30px 15px 25px;  
+    }  
+  
+    .hero-logo {  
+        max-width: 150px;  
+    }  
+}      
+
+/* Tätigkeitsbereich mit Portrait */  
+.profile-section {  
+    display: flex;  
+    align-items: center;  
+    gap: 40px;  
+    margin: 40px 0;  
+  }  
+    
+  .profile-text {  
+    flex: 1;  
+  }  
+    
+  .profile-image img {  
+    width: 220px;  
+    height: 220px;  
+    object-fit: cover;
+    background-color: transparent;    
+  }  
+
+.cv-section {  
+    max-width: 900px;  
+    margin: 40px auto;  
+    padding: 0 20px;  
+    line-height: 1.6;  
+}  
+  
+.cv-section h2 {  
+    margin-bottom: 20px;  
+}  
+  
+.cv-section p {  
+    margin-bottom: 15px;  
+}  
+  /* Responsive: untereinander auf kleinen Geräten */  
+  @media (max-width: 700px) {  
+    .profile-section {  
+      flex-direction: column-reverse;  
+      text-align: center;  
+    }  
+  }  
+
+  .site-header {  
+    position: sticky;  
+    top: 0;  
+    background-color: white;  
+    z-index: 1000;  
+    border-bottom: 1px solid #e0e0e0; 
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); 
+}  
+  
+.site-header nav {  
+    max-width: 1200px;  
+    margin: 0 auto;  
+    padding: 12px 24px;  
+}  
+
+ 
